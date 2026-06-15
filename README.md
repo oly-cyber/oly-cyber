@@ -1,35 +1,42 @@
-Hi, I'm Olga 👋
-🎯 Cybersecurity student passionate about penetration testing and SOC analysis.
-📍 Based in Italy | Currently studying at Istituto Volta
+# Ciao, sono Olga 👋
 
-🏆 Certifications
-Certification
-Status
-CompTIA Security+ SY0-701
-✅ Passed — March 2026
-Cisco CCST Cybersecurity
-🔄 In progress
-eJPT
-🎯 Next goal
+🎯 Cybersecurity professional in transizione, con passione per penetration testing e analisi SOC.
+📍 Bologna, Italia
 
-🛠️ Skills
-Offensive: Nmap Burp Suite sqlmap Metasploit Netcat Impacket John the Ripper
-Defensive: SIEM Incident Response Network Defense Endpoint Security
-Networking: TCP/IP Subnetting VPN/IPSec Cisco IOS Packet Tracer
-OS & Tools: Kali Linux Windows VirtualBox pfSense
+---
 
-🔬 Practice & Labs
-🟥 HackTheBox — Starting Point Tier 0, 1, 2 completed
-🟩 TryHackMe — Jr Penetration Tester path (90% complete)
-🔧 Home Lab — Portable VirtualBox lab (Kali, pfSense, Windows) on external SSD
+## 🏆 Certificazioni
 
-📂 Repositories
-Repo
-Description
-htb-writeups
-HackTheBox machine writeups — techniques, tools, lessons learned
+| Certificazione | Stato | Score |
+|---|---|---|
+| CompTIA Security+ SY0-701 | ✅ Superato | 819/900 |
+| Cisco CCST Cybersecurity | ✅ Superato | 982/1000 |
+| eJPT | 🎯 Prossimo obiettivo | — |
 
-🎯 Goals
-Working toward junior roles in SOC Analysis and Penetration Testing at Italian cybersecurity firms.
+---
 
-"The more you sweat in training, the less you bleed in battle."
+## 🛠️ Competenze
+
+**Offensive:** Nmap, Burp Suite, Metasploit, Impacket, John the Ripper, sqlmap
+**Difensive:** Wazuh SIEM, Sysmon, BloodHound, Nessus, Incident Response
+**Sistemi:** Kali Linux, Windows Server, Active Directory, VirtualBox
+
+---
+
+## 🔬 Lab e Piattaforme
+
+🏠 **Home Lab** — Windows Server AD, Wazuh SIEM, Kali Linux
+- Simulazioni: Kerberoasting, BloodHound, brute force detection
+- Vulnerability assessment con Nessus
+
+🟥 **HackTheBox** — Starting Point Tiers 0-2 completati
+🟩 **TryHackMe** — Jr Penetration Tester 100%, Red Teaming 90%
+🔵 **BTLO** — Phishing, forensics, log analysis, incident response
+
+---
+
+## 🎯 Obiettivo
+
+Junior SOC Analyst o Cybersecurity Analyst presso aziende italiane.
+
+*"Più si suda in allenamento, meno si sanguina in battaglia."*
